@@ -14,11 +14,6 @@ class AhmedSelim {
   final String location = "Egypt";
   final String email = "ahmedshaabanselem@gmail.com";
 
-  List<String> get currentlyLearning => [
-    "Responsive & Adaptive UI",
-    "Google Maps Integration",
-    "Payment Processing",
-  ];
 
   List<String> get openToCollaborateOn => [
     "Responsive & Adaptive UI",
