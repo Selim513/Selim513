@@ -1,34 +1,144 @@
-Hi 👋 My name is Ahmed Selim
-============================
+![Header](https://capsule-render.vercel.app/api?type=waving&color=0:027DFD,100:0553B1&height=220&section=header&text=Ahmed%20Selim&fontSize=45&fontColor=ffffff&animation=fadeIn&desc=Flutter%20Developer%20%7C%20Mobile%20App%20Developer&descSize=18&descAlignY=65)
 
-"Passionate Flutter Developer | Building Experiences, One App at a Time"
-------------------------------------------------------------------------
-
-Here's a longer description for your profile that details your skills, learning path, and professional mindset as a Flutter developer: "Aspiring Flutter Developer | Building Innovative Mobile Experiences" I'm a dedicated Flutter developer with a passion for creating intuitive and engaging mobile applications. As someone who is constantly expanding my knowledge, I'm currently refining my skills in responsive adaptive UI, Google Maps integration, and payment processing to ensure that I can develop comprehensive, feature-rich apps. My technical expertise includes working with Firebase for backend services, RESTful APIs for dynamic data handling, and state management using Cubit and basic BLoC. My goal is to deliver clean, maintainable code and visually appealing UI, focusing on an exceptional user experience in every project. Open to collaborating with clients who value creativity, user-centered design, and technical reliability.
-
-![Profile views](https://komarev.com/ghpvc/?username=Selim513&color=blue)
-
-
-* 🌍  I'm based in Egypty
-* ✉️  You can contact me at [ahmedshaabanselem@gmail.com](mailto:ahmedshaabanselem@gmail.com)
-* 🤝  I'm open to collaborating on responsive adaptive UI ,Google Maps integration, and payment processing
-  
-
-
-### Skills
-
-
-<p align="left">
-<a href="https://dart.dev/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/dart-colored.svg" width="36" height="36" alt="Dart" /></a><a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/git-colored.svg" width="36" height="36" alt="Git" /></a><a href="https://code.visualstudio.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/visualstudiocode.svg" width="36" height="36" alt="VS Code" /></a><a href="https://www.figma.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/figma-colored.svg" width="36" height="36" alt="Figma" /></a><a href="https://cloud.google.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/googlecloud-colored.svg" width="36" height="36" alt="Google Cloud" /></a><a href="https://flutter.dev/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/flutter-colored.svg" width="36" height="36" alt="Flutter" /></a>
+<p align="center">
+  <img src="https://img.shields.io/badge/Open%20to%20Collaborate-Let's%20Talk!-brightgreen?style=for-the-badge&logo=handshake&logoColor=white" alt="Open to Collaborate" />
+  <img src="https://komarev.com/ghpvc/?username=Selim513&style=for-the-badge&color=027DFD" alt="Profile Views" />
 </p>
 
+## <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="40"> About Me
 
-### Socials
+```dart
+class AhmedSelim {
+  final String name = "Ahmed Shaaban Selem";
+  final String role = "Flutter Developer";
+  final String location = "Egypt";
+  final String email = "ahmedshaabanselem@gmail.com";
 
-<p align="left"> <a href="https://www.facebook.com/Ahmed.LimitLesss/" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/facebook-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/facebook.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/facebook.svg" width="32" height="32" /> </picture> </a> <a href="https://www.github.com/Selim513" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" /> </picture> </a> <a href="http://www.instagram.com/ahmedshaabanselem/" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/instagram-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/instagram.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/instagram.svg" width="32" height="32" /> </picture> </a> <a href="https://www.linkedin.com/in/ahmed-shaaban-0a6847263/" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" /> </picture> </a> <a href="https://www.x.com/ahmedshaaban513" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/twitter-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/twitter.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/twitter.svg" width="32" height="32" /> </picture> </a></p>
+  List<String> get currentlyLearning => [
+    "Responsive & Adaptive UI",
+    "Google Maps Integration",
+    "Payment Processing",
+  ];
 
-### Badges
+  List<String> get openToCollaborateOn => [
+    "Responsive & Adaptive UI",
+    "Google Maps Integration",
+    "Payment Processing",
+  ];
 
-<b>My GitHub Stats</b>
+  String get philosophy =>
+    "Building clean, maintainable code with visually "
+    "appealing UI focused on exceptional user experience.";
+}
+```
 
-<a href="http://www.github.com/Selim513"><img src="https://github-readme-stats.vercel.app/api?username=Selim513&show_icons=true&hide=prs,issues,&count_private=true&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=000000&hide_border=true&show_icons=true" alt="Selim513's GitHub stats" /></a>
+---
+
+## Tech Stack
+
+### Mobile Development
+![Mobile](https://skillicons.dev/icons?i=flutter,dart&perline=10)
+
+### Backend & Services
+![Backend](https://skillicons.dev/icons?i=firebase,supabase&perline=10)
+<img src="https://img.shields.io/badge/REST_API-Dio-027DFD?style=flat-square&logoColor=white" alt="REST API / Dio" />
+<img src="https://img.shields.io/badge/Google_Maps-Integration-34A853?style=flat-square&logo=googlemaps&logoColor=white" alt="Google Maps" />
+<img src="https://img.shields.io/badge/Payment-Processing-027DFD?style=flat-square&logo=stripe&logoColor=white" alt="Payment Processing" />
+
+### State Management & Analytics
+<img src="https://img.shields.io/badge/BLoC-Pattern-027DFD?style=flat-square" alt="BLoC" />
+<img src="https://img.shields.io/badge/Cubit-State_Management-027DFD?style=flat-square" alt="Cubit" />
+<img src="https://img.shields.io/badge/Mixpanel-Analytics-7B3FA0?style=flat-square&logo=mixpanel&logoColor=white" alt="Mixpanel" />
+
+### Tools & Platforms
+![Tools](https://skillicons.dev/icons?i=git,github,vscode,androidstudio,figma,postman&perline=10)
+
+---
+
+## Published Apps
+
+### Swift Lab
+A professional platform for streamlining communication between dental clinics and labs with digital order management.
+
+- Digital order configuration with precise component and shade selection
+- Real-time order tracking from production to delivery
+- Push notifications for instant status updates
+- File attachments for photos, technical docs, and dental charts
+- Complete order history and clinic management
+
+<p>
+  <a href="https://apps.apple.com/ae/app/swift-lab/id6761348062">
+    <img src="https://img.shields.io/badge/App_Store-Download-000000?style=for-the-badge&logo=apple&logoColor=white" alt="App Store" />
+  </a>
+  <a href="https://play.google.com/store/apps/details?id=com.swiftlab.swiftlabuae">
+    <img src="https://img.shields.io/badge/Google_Play-Download-34A853?style=for-the-badge&logo=googleplay&logoColor=white" alt="Google Play" />
+  </a>
+</p>
+
+---
+
+### iSmile Kids
+A smart and interactive app that makes dental care fun, educational, and stress-free for children. Developed with iSmile Dental Center.
+
+- Easy appointment booking with pediatric dentists
+- Smart reminders for brushing time and dental checkups
+- Interactive educational lessons on oral hygiene
+- Progress tracking and personalized achievement board
+- Guided brushing timer for proper technique
+- Apple Sign-In and Google Sign-In support
+
+<p>
+  <a href="https://apps.apple.com/us/app/i-smile-kids/id6754278317">
+    <img src="https://img.shields.io/badge/App_Store-Download-000000?style=for-the-badge&logo=apple&logoColor=white" alt="App Store" />
+  </a>
+  <a href="https://play.google.com/store/apps/details?id=com.ismilekids.ismile">
+    <img src="https://img.shields.io/badge/Google_Play-Download-34A853?style=for-the-badge&logo=googleplay&logoColor=white" alt="Google Play" />
+  </a>
+</p>
+
+---
+
+## GitHub Stats
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Selim513&show_icons=true&theme=dark&hide_border=true&title_color=027DFD&text_color=ffffff&icon_color=027DFD&hide=prs,issues&count_private=true&bg_color=00000000" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=Selim513&show_icons=true&theme=default&hide_border=true&title_color=027DFD&text_color=24292f&icon_color=027DFD&hide=prs,issues&count_private=true" />
+    <img height="170" src="https://github-readme-stats.vercel.app/api?username=Selim513&show_icons=true&theme=transparent&hide_border=true&title_color=027DFD&text_color=586069&icon_color=027DFD&hide=prs,issues&count_private=true" alt="GitHub Stats" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Selim513&layout=compact&theme=dark&hide_border=true&title_color=027DFD&text_color=ffffff&langs_count=8&bg_color=00000000" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Selim513&layout=compact&theme=default&hide_border=true&title_color=027DFD&text_color=24292f&langs_count=8" />
+    <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Selim513&layout=compact&theme=transparent&hide_border=true&title_color=027DFD&text_color=586069&langs_count=8" alt="Top Languages" />
+  </picture>
+  <img height="170" src="https://streak-stats.demolab.com?user=Selim513&theme=transparent&hide_border=true&ring=027DFD&fire=027DFD&currStreakLabel=027DFD&sideLabels=027DFD&dates=586069" alt="GitHub Streak" />
+</p>
+
+---
+
+## Connect With Me
+
+<p align="center">
+  <a href="mailto:ahmedshaabanselem@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://linkedin.com/in/ahmed-shaaban-0a6847263">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://github.com/Selim513">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+</p>
+<p align="center">
+  <a href="https://x.com/ahmedshaaban513">
+    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X/Twitter" />
+  </a>
+  <a href="https://facebook.com/Ahmed.LimitLesss">
+    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" />
+  </a>
+  <a href="https://instagram.com/ahmedshaabanselem">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  </a>
+</p>
+
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:027DFD,100:0553B1&height=120&section=footer&text=Thanks%20for%20visiting!&fontSize=20&fontColor=ffffff&animation=fadeIn)
