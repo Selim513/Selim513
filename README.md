@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://github.com/Selim513">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=4C8DFF&center=true&vCenter=true&width=640&lines=Mobile-first+Software+Engineer;Flutter+apps+live+on+App+Store+%26+Google+Play;Full-stack+web+in+any+framework;Building+faster+with+Claude+Code;Desktop+tools+in+Go;Clean+architecture.+Pixel-perfect+UI." alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=4C8DFF&center=true&vCenter=true&width=640&lines=Mobile-first+Software+Engineer;Flutter+apps+live+on+App+Store+%26+Google+Play;Full-stack+web+in+any+framework;Desktop+tools+in+Go;Clean+architecture.+Pixel-perfect+UI." alt="Typing SVG" />
   </a>
 </p>
 
@@ -13,7 +13,6 @@
   <img src="https://img.shields.io/badge/Apps_on_Stores-4-027DFD?style=for-the-badge&logo=rocket&logoColor=white" alt="Shipped apps" />
   <img src="https://img.shields.io/badge/Mobile-Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter" />
   <img src="https://img.shields.io/badge/Web-Any_Framework-000000?style=for-the-badge&logo=html5&logoColor=white" alt="Web" />
-  <img src="https://img.shields.io/badge/Built_with-Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude Code" />
   <img src="https://komarev.com/ghpvc/?username=Selim513&style=for-the-badge&color=6E40C9&label=Profile+Views" alt="Profile views" />
 </p>
 
@@ -59,7 +58,7 @@ class AhmedSelim extends SoftwareEngineer {
   <img src="https://skillicons.dev/icons?i=flutter,dart,kotlin,swift,firebase&theme=dark" alt="Mobile" />
 </p>
 
-<p align="center"><b>🌐 Web & Backend</b> — any framework, built with Claude Code</p>
+<p align="center"><b>🌐 Web & Backend</b> — any framework</p>
 <p align="center">
   <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,nodejs,vite,threejs&theme=dark" alt="Web" />
 </p>
