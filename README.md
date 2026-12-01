@@ -1,139 +1,203 @@
-![Header](https://capsule-render.vercel.app/api?type=waving&color=0:027DFD,100:0553B1&height=220&section=header&text=Ahmed%20Selim&fontSize=45&fontColor=ffffff&animation=fadeIn&desc=Flutter%20Developer%20%7C%20Mobile%20App%20Developer&descSize=18&descAlignY=65)
-
+<!-- Header -->
 <p align="center">
-  <img src="https://img.shields.io/badge/Open%20to%20Collaborate-Let's%20Talk!-brightgreen?style=for-the-badge&logo=handshake&logoColor=white" alt="Open to Collaborate" />
-  <img src="https://komarev.com/ghpvc/?username=Selim513&style=for-the-badge&color=027DFD" alt="Profile Views" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6E40C9,50:3B5BDB,100:027DFD&height=230&section=header&text=Ahmed%20Selim&fontSize=58&fontColor=ffffff&fontAlignY=36&animation=fadeIn&desc=Software%20Engineer&descSize=20&descAlignY=58" width="100%" alt="Ahmed Selim" />
 </p>
 
-## <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="40"> About Me
+<p align="center">
+  <a href="https://github.com/Selim513">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=4C8DFF&center=true&vCenter=true&width=640&lines=Flutter+apps+live+on+App+Store+%26+Google+Play;Full-stack+web+with+Next.js+%2B+TypeScript;Desktop+tools+in+Go;Clean+architecture.+Pixel-perfect+UI." alt="Typing SVG" />
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Apps_on_Stores-3-027DFD?style=for-the-badge&logo=rocket&logoColor=white" alt="Shipped apps" />
+  <img src="https://img.shields.io/badge/Mobile-Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter" />
+  <img src="https://img.shields.io/badge/Web-Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
+  <img src="https://komarev.com/ghpvc/?username=Selim513&style=for-the-badge&color=6E40C9&label=Profile+Views" alt="Profile views" />
+</p>
+
+---
+
+## 👨‍💻 About Me
 
 ```dart
-class AhmedSelim {
-  final String name = "Ahmed Shaaban Selem";
-  final String role = "Flutter Developer";
-  final String location = "Egypt";
-  final String email = "ahmedshaabanselem@gmail.com";
+class AhmedSelim extends SoftwareEngineer {
+  final location = "Egypt 🇪🇬";
+  final focus    = ["Mobile (Flutter)", "Web (Next.js)", "Desktop (Go)"];
 
-
-  List<String> get openToCollaborateOn => [
-    "Responsive & Adaptive UI",
-    "Google Maps Integration",
-    "Payment Processing",
+  final shipping = [
+    "Production apps on App Store & Google Play",
+    "SaaS dashboards & management systems",
+    "Subscriptions, payments, push notifications, real-time chat",
   ];
 
+  final languages = ["English", "العربية — full RTL support"];
+
   String get philosophy =>
-    "Building clean, maintainable code with visually "
-    "appealing UI focused on exceptional user experience.";
+      "Clean architecture, fast UI, and code the next dev enjoys reading.";
 }
 ```
 
----
+### ⚡ What I'm working on now
 
-## Tech Stack
-
-### Mobile Development
-![Mobile](https://skillicons.dev/icons?i=flutter,dart&perline=10)
-
-### Backend & Services
-![Backend](https://skillicons.dev/icons?i=firebase,supabase&perline=10)
-<img src="https://img.shields.io/badge/REST_API-Dio-027DFD?style=flat-square&logoColor=white" alt="REST API / Dio" />
-<img src="https://img.shields.io/badge/Google_Maps-Integration-34A853?style=flat-square&logo=googlemaps&logoColor=white" alt="Google Maps" />
-<img src="https://img.shields.io/badge/Payment-Processing-027DFD?style=flat-square&logo=stripe&logoColor=white" alt="Payment Processing" />
-
-### State Management & Analytics
-<img src="https://img.shields.io/badge/BLoC-Pattern-027DFD?style=flat-square" alt="BLoC" />
-<img src="https://img.shields.io/badge/Cubit-State_Management-027DFD?style=flat-square" alt="Cubit" />
-<img src="https://img.shields.io/badge/Mixpanel-Analytics-7B3FA0?style=flat-square&logo=mixpanel&logoColor=white" alt="Mixpanel" />
-
-### Tools & Platforms
-![Tools](https://skillicons.dev/icons?i=git,github,vscode,androidstudio,figma,postman&perline=10)
+- 🤖 Building an **AI assistant** feature for a production mobile app
+- 💬 Shipping new features to **SwiftLab** & **SwiftLab Staff** — voice messages, multi-image chat, live order updates
+- 🌙 Growing **NubiNook** — subscriptions, one-off story purchases, Arabic localization
+- 🧑‍💼 Building **Field Workforce HR** — a full-stack SaaS for field teams
 
 ---
 
-## Published Apps
+## 🛠️ Tech Stack
 
-### Swift Lab
-A professional platform for streamlining communication between dental clinics and labs with digital order management.
+<p align="center"><b>📱 Mobile</b></p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=flutter,dart,kotlin,swift,firebase&theme=dark" alt="Mobile" />
+</p>
 
-- Digital order configuration with precise component and shade selection
-- Real-time order tracking from production to delivery
-- Push notifications for instant status updates
-- File attachments for photos, technical docs, and dental charts
-- Complete order history and clinic management
+<p align="center"><b>🌐 Web & Backend</b></p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,nodejs,vite,threejs&theme=dark" alt="Web" />
+</p>
 
-<p>
-  <a href="https://apps.apple.com/ae/app/swift-lab/id6761348062">
-    <img src="https://img.shields.io/badge/App_Store-Download-000000?style=for-the-badge&logo=apple&logoColor=white" alt="App Store" />
-  </a>
-  <a href="https://play.google.com/store/apps/details?id=com.swiftlab.swiftlabuae">
-    <img src="https://img.shields.io/badge/Google_Play-Download-34A853?style=for-the-badge&logo=googleplay&logoColor=white" alt="Google Play" />
-  </a>
+<p align="center"><b>🗄️ Data, Desktop & Cloud</b></p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=supabase,postgres,sqlite,go,vercel&theme=dark" alt="Data and cloud" />
+</p>
+
+<p align="center"><b>🧰 Tools</b></p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,androidstudio,figma,postman&theme=dark" alt="Tools" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/BLoC_/_Cubit-0175C2?style=flat-square&logo=flutter&logoColor=white" />
+  <img src="https://img.shields.io/badge/Clean_Architecture-6E40C9?style=flat-square" />
+  <img src="https://img.shields.io/badge/Dio_/_REST-027DFD?style=flat-square" />
+  <img src="https://img.shields.io/badge/go__router-02569B?style=flat-square" />
+  <img src="https://img.shields.io/badge/RevenueCat-F25A5A?style=flat-square" />
+  <img src="https://img.shields.io/badge/Sentry-362D59?style=flat-square&logo=sentry&logoColor=white" />
+  <img src="https://img.shields.io/badge/Drizzle_ORM-C5F74F?style=flat-square&logo=drizzle&logoColor=black" />
+  <img src="https://img.shields.io/badge/Better_Auth-111111?style=flat-square" />
+  <img src="https://img.shields.io/badge/Zod-3E67B1?style=flat-square&logo=zod&logoColor=white" />
+  <img src="https://img.shields.io/badge/shadcn/ui-000000?style=flat-square&logo=shadcnui&logoColor=white" />
+  <img src="https://img.shields.io/badge/GSAP-0AE448?style=flat-square&logo=greensock&logoColor=black" />
+  <img src="https://img.shields.io/badge/Turso-4FF8D2?style=flat-square&logo=turso&logoColor=black" />
+  <img src="https://img.shields.io/badge/Leaflet-199900?style=flat-square&logo=leaflet&logoColor=white" />
+  <img src="https://img.shields.io/badge/Wails-DF0000?style=flat-square" />
 </p>
 
 ---
 
-### iSmile Kids
-A smart and interactive app that makes dental care fun, educational, and stress-free for children. Developed with iSmile Dental Center.
+## 🚀 Featured Projects
 
-- Easy appointment booking with pediatric dentists
-- Smart reminders for brushing time and dental checkups
-- Interactive educational lessons on oral hygiene
-- Progress tracking and personalized achievement board
-- Guided brushing timer for proper technique
-- Apple Sign-In and Google Sign-In support
-
-<p>
-  <a href="https://apps.apple.com/us/app/i-smile-kids/id6754278317">
-    <img src="https://img.shields.io/badge/App_Store-Download-000000?style=for-the-badge&logo=apple&logoColor=white" alt="App Store" />
-  </a>
-  <a href="https://play.google.com/store/apps/details?id=com.ismilekids.ismile">
-    <img src="https://img.shields.io/badge/Google_Play-Download-34A853?style=for-the-badge&logo=googleplay&logoColor=white" alt="Google Play" />
-  </a>
-</p>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🌙 NubiNook</h3>
+      <p>Personalized bedtime stories app — record your own voice, sleep stories, and background audio playback.</p>
+      <ul>
+        <li>Subscriptions & one-off story purchases (RevenueCat)</li>
+        <li>Background audio with a shared player service</li>
+        <li>Arabic localization with full RTL</li>
+        <li>Push notifications, Google Sign-In, offer codes</li>
+      </ul>
+      <a href="https://apps.apple.com/us/app/nubinook/id6790202751"><img src="https://img.shields.io/badge/App_Store-000000?style=for-the-badge&logo=apple&logoColor=white" /></a>
+      <a href="https://play.google.com/store/apps/details?id=com.nubinook.nubinook"><img src="https://img.shields.io/badge/Google_Play-34A853?style=for-the-badge&logo=googleplay&logoColor=white" /></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🦷 Swift Lab</h3>
+      <p>Connects dental clinics with dental labs — digital orders, tracking, and chat in one place.</p>
+      <ul>
+        <li>Digital order setup with component & shade selection</li>
+        <li>Real-time order tracking & push notifications</li>
+        <li>In-app chat with voice messages & image sharing</li>
+        <li>Companion <b>Swift Lab Staff</b> app for the lab team</li>
+      </ul>
+      <a href="https://apps.apple.com/ae/app/swift-lab/id6761348062"><img src="https://img.shields.io/badge/App_Store-000000?style=for-the-badge&logo=apple&logoColor=white" /></a>
+      <a href="https://play.google.com/store/apps/details?id=com.swiftlab.swiftlabuae"><img src="https://img.shields.io/badge/Google_Play-34A853?style=for-the-badge&logo=googleplay&logoColor=white" /></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>😁 iSmile Kids</h3>
+      <p>Makes dental care fun for children — built with iSmile Dental Center.</p>
+      <ul>
+        <li>Appointment booking with pediatric dentists</li>
+        <li>Brushing timer, reminders & achievement board</li>
+        <li>Rewards, prizes & QR code scanning</li>
+        <li>Apple & Google Sign-In</li>
+      </ul>
+      <a href="https://apps.apple.com/us/app/i-smile-kids/id6754278317"><img src="https://img.shields.io/badge/App_Store-000000?style=for-the-badge&logo=apple&logoColor=white" /></a>
+      <a href="https://play.google.com/store/apps/details?id=com.ismilekids.ismile"><img src="https://img.shields.io/badge/Google_Play-34A853?style=for-the-badge&logo=googleplay&logoColor=white" /></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🧑‍💼 Field Workforce HR</h3>
+      <p>Full-stack SaaS for managing field teams at network infrastructure companies.</p>
+      <ul>
+        <li>GPS geofencing attendance on live maps</li>
+        <li>Multi-site daily shift scheduling</li>
+        <li>Role-based auth, ready for a Flutter mobile client</li>
+      </ul>
+      <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+      <img src="https://img.shields.io/badge/Drizzle-C5F74F?style=flat-square&logo=drizzle&logoColor=black" />
+      <img src="https://img.shields.io/badge/Turso-4FF8D2?style=flat-square&logo=turso&logoColor=black" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🏥 Dental Clinic System</h3>
+      <p>Web app to run a dental clinic — appointments, patient records with medical alerts, treatment notes, payments & balances, WhatsApp reminders and owner reports. Fully <b>Arabic & English</b>.</p>
+      <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
+      <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" />
+      <img src="https://img.shields.io/badge/shadcn/ui-000000?style=flat-square&logo=shadcnui&logoColor=white" />
+    </td>
+    <td width="50%" valign="top">
+      <h3>🗂️ Claude Session Organizer</h3>
+      <p>Desktop app to browse, rename, tag, star and search your Claude Code sessions — grouped by project, with live session tracking. macOS & Windows.</p>
+      <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" />
+      <img src="https://img.shields.io/badge/Wails-DF0000?style=flat-square" />
+      <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+    </td>
+  </tr>
+</table>
 
 ---
 
-## GitHub Stats
+## 📊 GitHub Activity
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Selim513&show_icons=true&theme=dark&hide_border=true&title_color=027DFD&text_color=ffffff&icon_color=027DFD&hide=prs,issues&count_private=true&bg_color=00000000" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=Selim513&show_icons=true&theme=default&hide_border=true&title_color=027DFD&text_color=24292f&icon_color=027DFD&hide=prs,issues&count_private=true" />
-    <img height="170" src="https://github-readme-stats.vercel.app/api?username=Selim513&show_icons=true&theme=transparent&hide_border=true&title_color=027DFD&text_color=586069&icon_color=027DFD&hide=prs,issues&count_private=true" alt="GitHub Stats" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Selim513/Selim513/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Selim513/Selim513/output/github-contribution-grid-snake.svg" />
+    <img alt="Contribution snake" src="https://raw.githubusercontent.com/Selim513/Selim513/output/github-contribution-grid-snake.svg" />
   </picture>
+</p>
+
+<p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Selim513&layout=compact&theme=dark&hide_border=true&title_color=027DFD&text_color=ffffff&langs_count=8&bg_color=00000000" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Selim513&layout=compact&theme=default&hide_border=true&title_color=027DFD&text_color=24292f&langs_count=8" />
-    <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Selim513&layout=compact&theme=transparent&hide_border=true&title_color=027DFD&text_color=586069&langs_count=8" alt="Top Languages" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Selim513&theme=transparent&hide_border=true&background=00000000&ring=6E40C9&fire=027DFD&currStreakLabel=4C8DFF&sideLabels=ffffff&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e&stroke=30363d" />
+    <img alt="GitHub streak" src="https://streak-stats.demolab.com?user=Selim513&theme=transparent&hide_border=true&ring=6E40C9&fire=027DFD&currStreakLabel=3B5BDB&sideLabels=24292f&currStreakNum=24292f&sideNums=24292f&dates=57606a&stroke=d0d7de" />
   </picture>
-  <img height="170" src="https://streak-stats.demolab.com?user=Selim513&theme=transparent&hide_border=true&ring=027DFD&fire=027DFD&currStreakLabel=027DFD&sideLabels=027DFD&dates=586069" alt="GitHub Streak" />
 </p>
 
 ---
 
-## Connect With Me
+## 🤝 Connect With Me
 
 <p align="center">
-  <a href="mailto:ahmedshaabanselem@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://linkedin.com/in/ahmed-shaaban-0a6847263">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://github.com/Selim513">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-</p>
-<p align="center">
-  <a href="https://x.com/ahmedshaaban513">
-    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X/Twitter" />
-  </a>
-  <a href="https://facebook.com/Ahmed.LimitLesss">
-    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" />
-  </a>
-  <a href="https://instagram.com/ahmedshaabanselem">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-  </a>
+  <a href="mailto:ahmedshaabanselem@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://linkedin.com/in/ahmed-shaaban-0a6847263"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://x.com/ahmedshaaban513"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+  <a href="https://facebook.com/Ahmed.LimitLesss"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
+  <a href="https://instagram.com/ahmedshaabanselem"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
 </p>
 
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:027DFD,100:0553B1&height=120&section=footer&text=Thanks%20for%20visiting!&fontSize=20&fontColor=ffffff&animation=fadeIn)
+<p align="center">
+  <img src="https://img.shields.io/badge/Open_to-Freelance_%26_Full--time-2ea44f?style=for-the-badge" alt="Open to work" />
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:027DFD,50:3B5BDB,100:6E40C9&height=120&section=footer" width="100%" alt="" />
+</p>
