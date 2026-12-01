@@ -34,7 +34,7 @@ class AhmedSelim extends SoftwareEngineer {
     "Subscriptions, payments, push notifications, real-time chat",
   ];
 
-  final languages = ["English", "العربية — full RTL support"];
+  final languages = ["Arabic", "English"];
 
   String get philosophy =>
       "Clean architecture, fast UI, and code the next dev enjoys reading.";
@@ -43,10 +43,12 @@ class AhmedSelim extends SoftwareEngineer {
 
 ### ⚡ What I'm working on now
 
-- 🤖 Building an **AI assistant** feature for a production mobile app
-- 💬 Shipping new features to **SwiftLab** & **SwiftLab Staff** — voice messages, multi-image chat, live order updates
-- 🌙 Growing **NubiNook** — subscriptions, one-off story purchases, Arabic localization
-- 🧑‍💼 Building **Field Workforce HR** — a full-stack SaaS for field teams
+- 🤖 An **AI assistant** inside a mobile app
+- 🎙️ **Voice messages** and **multi-image sharing** in real-time chat
+- 💳 **In-app subscriptions** and **one-off purchases**
+- 🔄 **Live updates** with smart caching and auto-refresh
+- 🌍 **Arabic & English** apps with right-to-left layouts
+- 📍 **GPS attendance** on live maps for a full-stack web system
 
 ---
 
