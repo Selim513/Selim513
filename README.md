@@ -1,18 +1,19 @@
 <!-- Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6E40C9,50:3B5BDB,100:027DFD&height=230&section=header&text=Ahmed%20Selim&fontSize=58&fontColor=ffffff&fontAlignY=36&animation=fadeIn&desc=Software%20Engineer&descSize=20&descAlignY=58" width="100%" alt="Ahmed Selim" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6E40C9,50:3B5BDB,100:027DFD&height=230&section=header&text=Ahmed%20Selim&fontSize=58&fontColor=ffffff&fontAlignY=36&animation=fadeIn&desc=Software%20Engineer%20%C2%B7%20Mobile%20Focused&descSize=20&descAlignY=58" width="100%" alt="Ahmed Selim" />
 </p>
 
 <p align="center">
   <a href="https://github.com/Selim513">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=4C8DFF&center=true&vCenter=true&width=640&lines=Flutter+apps+live+on+App+Store+%26+Google+Play;Full-stack+web+with+Next.js+%2B+TypeScript;Desktop+tools+in+Go;Clean+architecture.+Pixel-perfect+UI." alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=4C8DFF&center=true&vCenter=true&width=640&lines=Mobile-first+Software+Engineer;Flutter+apps+live+on+App+Store+%26+Google+Play;Full-stack+web+in+any+framework;Building+faster+with+Claude+Code;Desktop+tools+in+Go;Clean+architecture.+Pixel-perfect+UI." alt="Typing SVG" />
   </a>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Apps_on_Stores-3-027DFD?style=for-the-badge&logo=rocket&logoColor=white" alt="Shipped apps" />
+  <img src="https://img.shields.io/badge/Apps_on_Stores-4-027DFD?style=for-the-badge&logo=rocket&logoColor=white" alt="Shipped apps" />
   <img src="https://img.shields.io/badge/Mobile-Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter" />
-  <img src="https://img.shields.io/badge/Web-Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/Web-Any_Framework-000000?style=for-the-badge&logo=html5&logoColor=white" alt="Web" />
+  <img src="https://img.shields.io/badge/Built_with-Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude Code" />
   <img src="https://komarev.com/ghpvc/?username=Selim513&style=for-the-badge&color=6E40C9&label=Profile+Views" alt="Profile views" />
 </p>
 
@@ -22,12 +23,14 @@
 
 ```dart
 class AhmedSelim extends SoftwareEngineer {
-  final location = "Egypt 🇪🇬";
-  final focus    = ["Mobile (Flutter)", "Web (Next.js)", "Desktop (Go)"];
+  final location  = "Egypt 🇪🇬";
+  final mainFocus = "Mobile — Flutter (iOS & Android)";
+  final alsoBuild = ["Web (any framework)", "Desktop (Go)"];
+  final workflow  = "AI-assisted development with Claude Code";
 
-  final shipping = [
+  final shipping  = [
     "Production apps on App Store & Google Play",
-    "SaaS dashboards & management systems",
+    "SaaS dashboards, management systems & company websites",
     "Subscriptions, payments, push notifications, real-time chat",
   ];
 
@@ -49,12 +52,12 @@ class AhmedSelim extends SoftwareEngineer {
 
 ## 🛠️ Tech Stack
 
-<p align="center"><b>📱 Mobile</b></p>
+<p align="center"><b>📱 Mobile</b> — main focus</p>
 <p align="center">
   <img src="https://skillicons.dev/icons?i=flutter,dart,kotlin,swift,firebase&theme=dark" alt="Mobile" />
 </p>
 
-<p align="center"><b>🌐 Web & Backend</b></p>
+<p align="center"><b>🌐 Web & Backend</b> — any framework, built with Claude Code</p>
 <p align="center">
   <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,nodejs,vite,threejs&theme=dark" alt="Web" />
 </p>
@@ -67,6 +70,9 @@ class AhmedSelim extends SoftwareEngineer {
 <p align="center"><b>🧰 Tools</b></p>
 <p align="center">
   <img src="https://skillicons.dev/icons?i=git,github,vscode,androidstudio,figma,postman&theme=dark" alt="Tools" />
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude Code" />
 </p>
 
 <p align="center">
@@ -111,13 +117,24 @@ class AhmedSelim extends SoftwareEngineer {
         <li>Digital order setup with component & shade selection</li>
         <li>Real-time order tracking & push notifications</li>
         <li>In-app chat with voice messages & image sharing</li>
-        <li>Companion <b>Swift Lab Staff</b> app for the lab team</li>
       </ul>
       <a href="https://apps.apple.com/ae/app/swift-lab/id6761348062"><img src="https://img.shields.io/badge/App_Store-000000?style=for-the-badge&logo=apple&logoColor=white" /></a>
       <a href="https://play.google.com/store/apps/details?id=com.swiftlab.swiftlabuae"><img src="https://img.shields.io/badge/Google_Play-34A853?style=for-the-badge&logo=googleplay&logoColor=white" /></a>
     </td>
   </tr>
   <tr>
+    <td width="50%" valign="top">
+      <h3>🧪 Swift Lab Staff</h3>
+      <p>Companion app for the dental lab team — manage incoming orders and talk to clinics in real time.</p>
+      <ul>
+        <li>Order inbox with Late & Assigned-to-me filters</li>
+        <li>Chat with voice messages & multi-image sending</li>
+        <li>Quick order preview, caching & auto-refresh</li>
+        <li>Staging / production environment switching</li>
+      </ul>
+      <a href="https://apps.apple.com/us/app/swiftlab-staff/id6783048422"><img src="https://img.shields.io/badge/App_Store-000000?style=for-the-badge&logo=apple&logoColor=white" /></a>
+      <a href="https://play.google.com/store/apps/details?id=swiftlabstaff.swiftlabuae"><img src="https://img.shields.io/badge/Google_Play-34A853?style=for-the-badge&logo=googleplay&logoColor=white" /></a>
+    </td>
     <td width="50%" valign="top">
       <h3>😁 iSmile Kids</h3>
       <p>Makes dental care fun for children — built with iSmile Dental Center.</p>
@@ -130,6 +147,32 @@ class AhmedSelim extends SoftwareEngineer {
       <a href="https://apps.apple.com/us/app/i-smile-kids/id6754278317"><img src="https://img.shields.io/badge/App_Store-000000?style=for-the-badge&logo=apple&logoColor=white" /></a>
       <a href="https://play.google.com/store/apps/details?id=com.ismilekids.ismile"><img src="https://img.shields.io/badge/Google_Play-34A853?style=for-the-badge&logo=googleplay&logoColor=white" /></a>
     </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🏢 Apache Integrated Solutions</h3>
+      <p>Cinematic corporate website for an IT & systems integration company — designed and built end to end.</p>
+      <ul>
+        <li>3D scenes & a scroll-driven "building story"</li>
+        <li>Light/dark themes, smooth scroll & page transitions</li>
+        <li>Admin portal with QR gift welcome pages</li>
+        <li>SEO, structured data & performance tuning</li>
+      </ul>
+      <a href="https://apache-ksa.com"><img src="https://img.shields.io/badge/Live_Site-apache--ksa.com-6E40C9?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🧸 Rawdati Pro</h3>
+      <p>All-in-one management system for nurseries — from kids' attendance to the treasury.</p>
+      <ul>
+        <li>Attendance, tuition & receipts</li>
+        <li>Payroll, expenses & treasury</li>
+        <li>Point of sale, inventory & purchases</li>
+        <li>Financial reports, CSV export, backup & restore</li>
+      </ul>
+      <a href="https://rawdati-pro.vercel.app"><img src="https://img.shields.io/badge/Live_App-Rawdati_Pro-027DFD?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+    </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3>🧑‍💼 Field Workforce HR</h3>
       <p>Full-stack SaaS for managing field teams at network infrastructure companies.</p>
@@ -143,8 +186,6 @@ class AhmedSelim extends SoftwareEngineer {
       <img src="https://img.shields.io/badge/Drizzle-C5F74F?style=flat-square&logo=drizzle&logoColor=black" />
       <img src="https://img.shields.io/badge/Turso-4FF8D2?style=flat-square&logo=turso&logoColor=black" />
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h3>🏥 Dental Clinic System</h3>
       <p>Web app to run a dental clinic — appointments, patient records with medical alerts, treatment notes, payments & balances, WhatsApp reminders and owner reports. Fully <b>Arabic & English</b>.</p>
@@ -152,6 +193,8 @@ class AhmedSelim extends SoftwareEngineer {
       <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" />
       <img src="https://img.shields.io/badge/shadcn/ui-000000?style=flat-square&logo=shadcnui&logoColor=white" />
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3>🗂️ Claude Session Organizer</h3>
       <p>Desktop app to browse, rename, tag, star and search your Claude Code sessions — grouped by project, with live session tracking. macOS & Windows.</p>
