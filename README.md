@@ -190,7 +190,7 @@ class AhmedSelim extends SoftwareEngineer {
     </td>
     <td width="50%" valign="top">
       <h3>🏥 Dental Clinic System</h3>
-      <p>Web app to run a dental clinic — appointments, patient records with medical alerts, treatment notes, payments & balances, WhatsApp reminders and owner reports. Fully <b>Arabic & English</b>.</p>
+      <p><i>🤝 Contributed to</i> — a web app to run a dental clinic: appointments, patient records with medical alerts, treatment notes, payments & balances, WhatsApp reminders and owner reports. Fully <b>Arabic & English</b>.</p>
       <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
       <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" />
       <img src="https://img.shields.io/badge/shadcn/ui-000000?style=flat-square&logo=shadcnui&logoColor=white" />
