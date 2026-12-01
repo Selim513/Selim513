@@ -25,7 +25,6 @@ class AhmedSelim extends SoftwareEngineer {
   final location  = "Egypt 🇪🇬";
   final mainFocus = "Mobile — Flutter (iOS & Android)";
   final alsoBuild = ["Web (any framework)", "Desktop (Go)"];
-  final workflow  = "AI-assisted development with Claude Code";
 
   final shipping  = [
     "Production apps on App Store & Google Play",
@@ -71,9 +70,6 @@ class AhmedSelim extends SoftwareEngineer {
 <p align="center"><b>🧰 Tools</b></p>
 <p align="center">
   <img src="https://skillicons.dev/icons?i=git,github,vscode,androidstudio,figma,postman&theme=dark" alt="Tools" />
-</p>
-<p align="center">
-  <img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude Code" />
 </p>
 
 <p align="center">
